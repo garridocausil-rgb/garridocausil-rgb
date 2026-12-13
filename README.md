@@ -2,9 +2,9 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A371F7&center=true&vCenter=true&width=620&lines=Ingeniero+de+Sistemas;Desarrollo+Web+%26+Backend;Construyendo+productos+SaaS;Siempre+aprendiendo+algo+nuevo)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A371F7&center=true&vCenter=true&width=620&lines=Ingeniero+de+Sistemas;Desarrollo+de+software+con+Python;Redes+y+Seguridad+Inform%C3%A1tica;Buscando+mi+primera+oportunidad+profesional)](https://git.io/typing-svg)
 
-![Ubicación](https://img.shields.io/badge/📍_Colombia-1F6FEB?style=for-the-badge)
+![Ubicación](https://img.shields.io/badge/📍_Montería,_Colombia-1F6FEB?style=for-the-badge)
 ![Estado](https://img.shields.io/badge/💼_Abierto_a_oportunidades-2EA043?style=for-the-badge)
 
 </div>
@@ -13,49 +13,47 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy **Edgar Miguel Garrido Causil**, Ingeniero de Sistemas apasionado por construir software que resuelve problemas reales.
-Me enfoco en **desarrollo web, backend y arquitectura de aplicaciones**, con interés en
-productos SaaS, automatización y buenas prácticas de ingeniería.
+Soy **Edgar Miguel Garrido Causil**, Ingeniero de Sistemas egresado de la **Universidad Cooperativa de Colombia** (grado: septiembre de 2026) y con **matrícula profesional vigente (COPNIA)**.
 
-- 🤝 Abierto a colaborar en proyectos open source
+Tengo una base sólida en desarrollo de software, con enfoque en **Python y desarrollo web**, y formación complementaria en **arquitectura de redes y seguridad informática**. Busco mi primera oportunidad profesional: estoy abierto a distintas áreas y nuevos retos, y aporto compromiso, disciplina y capacidad de adaptación.
+
+- 🎓 Ingeniero de Sistemas, Universidad Cooperativa de Colombia
+- 🔐 Seminario de profundización en Arquitectura de Redes y Seguridad Informática (96 horas)
+- 🌱 Aprendiendo y construyendo proyectos para fortalecer mi portafolio
 - 📫 Contáctame: **garridocausil@gmail.com**
 
 ---
 
-## 🛠️ Stack tecnológico
+## 🛠️ Stack y habilidades
 
-**Lenguajes**
+**Programación**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend y bases de datos**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Herramientas y DevOps**
+**Herramientas**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Word](https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
+
+**Áreas de interés**
+
+![Desarrollo Web](https://img.shields.io/badge/Desarrollo_Web-A371F7?style=for-the-badge)
+![Redes](https://img.shields.io/badge/Redes-1F6FEB?style=for-the-badge)
+![Seguridad Informática](https://img.shields.io/badge/Seguridad_Informática-2EA043?style=for-the-badge)
+
+**Habilidades personales:** responsabilidad, orden, pensamiento lógico y analítico, empatía y resolución de problemas.
+
+---
+
+## 🎓 Formación
+
+| Año | Título | Institución |
+|---|---|---|
+| 2026 | **Ingeniero de Sistemas** | Universidad Cooperativa de Colombia, sede Montería |
+| 2026 | **Seminario en Arquitectura de Redes y Seguridad Informática** (96 h) | Universidad Cooperativa de Colombia, sede Montería |
 
 ---
 
@@ -65,8 +63,6 @@ productos SaaS, automatización y buenas prácticas de ingeniería.
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=garridocausil-rgb&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=garridocausil-rgb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-<img src="https://streak-stats.demolab.com?user=garridocausil-rgb&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
 
